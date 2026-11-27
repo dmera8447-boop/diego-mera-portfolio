@@ -123,8 +123,8 @@ export function WorkLedger({ lang, t, studies }: WorkLedgerProps) {
                     key={study.slug}
                     aria-hidden={i !== active}
                     className={cn(
-                      "absolute inset-0 transition-opacity duration-200",
-                      i === active ? "opacity-100" : "opacity-0",
+                      "absolute inset-0 transition-[opacity,filter] duration-200 ease-[var(--ease-out)]",
+                      i === active ? "opacity-100" : "opacity-0 blur-[2px]",
                     )}
                   >
                     <MediaSlot

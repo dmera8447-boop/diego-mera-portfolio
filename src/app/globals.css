@@ -153,6 +153,43 @@
 
   /* ---------- Movimiento ---------- */
 
+  /* Respuesta al presionar: todo lo que se pulsa se encoge un poco, rápido,
+     con salida fuerte. Los colores siguen cambiando en el mismo tiempo. */
+  .press {
+    transition-property: color, background-color, transform;
+    transition-duration: 160ms;
+    transition-timing-function: var(--ease-out);
+  }
+  .press:active {
+    transform: scale(0.97);
+  }
+  /* Bloques anchos (filas de contacto): 3% sería un salto visible */
+  .press-wide:active {
+    transform: scale(0.99);
+  }
+
+  /* Menú móvil: aparece en 200ms en vez de cortar de golpe; se cierra al instante */
+  .menu-panel {
+    transition:
+      opacity 200ms var(--ease-out),
+      transform 200ms var(--ease-out);
+    @starting-style {
+      opacity: 0;
+      transform: translateY(-8px);
+    }
+  }
+
+  /* Preguntas frecuentes: la respuesta entra con un fundido corto */
+  .faq::details-content {
+    opacity: 0;
+    transition:
+      opacity 200ms var(--ease-out),
+      content-visibility 200ms allow-discrete;
+  }
+  .faq[open]::details-content {
+    opacity: 1;
+  }
+
   /* Línea que sube desde detrás de su propia línea base (firma del sitio) */
   .mask-line {
     display: block;
@@ -215,6 +252,10 @@
     .fade-up {
       animation: none;
       opacity: 1;
+      transform: none;
+    }
+    .press:active,
+    .menu-panel {
       transform: none;
     }
     [data-armed] .reveal,

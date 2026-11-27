@@ -150,7 +150,7 @@ export function CallPlanner({ lang, t }: CallPlannerProps) {
                 aria-label={dayFmt.format(date)}
                 onClick={() => setDay(date)}
                 className={cn(
-                  "flex h-11 items-center justify-center font-medium tabular-nums transition-colors duration-150 md:h-12",
+                  "press flex h-11 items-center justify-center font-medium tabular-nums md:h-12",
                   "disabled:text-faint disabled:font-normal",
                   view.isOpen(date) && "bg-bg hover:bg-tone-2",
                   day &&
@@ -177,7 +177,7 @@ export function CallPlanner({ lang, t }: CallPlannerProps) {
               aria-pressed={time === slot}
               onClick={() => setTime(slot)}
               className={cn(
-                "min-h-11 px-4 font-medium tabular-nums transition-colors duration-150",
+                "press min-h-11 px-4 font-medium tabular-nums",
                 time === slot ? "bg-accent text-ink" : "bg-bg hover:bg-tone-2",
               )}
             >

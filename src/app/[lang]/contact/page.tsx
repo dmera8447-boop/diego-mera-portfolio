@@ -118,7 +118,7 @@ export default async function ContactPage({ params }: { params: Params }) {
               <details
                 key={item.q}
                 open={i === 0}
-                className="reveal group bg-tone open:bg-tone"
+                className="faq reveal group bg-tone"
                 style={{ "--i": i + 1 } as CSSProperties}
               >
                 <summary className="flex min-h-11 cursor-pointer list-none items-center justify-between gap-6 p-5 md:p-6 [&::-webkit-details-marker]:hidden">
@@ -127,7 +127,7 @@ export default async function ContactPage({ params }: { params: Params }) {
                   </span>
                   <span
                     aria-hidden="true"
-                    className="type-title transition-transform duration-200 group-open:rotate-45"
+                    className="type-title transition-transform duration-200 ease-[var(--ease-out)] group-open:rotate-45"
                   >
                     +
                   </span>

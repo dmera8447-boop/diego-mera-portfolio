@@ -7,8 +7,8 @@ type Variant = "primary" | "ink" | "link" | "linkInverse";
 const variants: Record<Variant, string> = {
   // Acción principal: un solo acento, siempre con texto en tinta
   primary:
-    "min-h-12 bg-accent px-6 py-3 text-ink hover:bg-ink hover:text-on-ink",
-  ink: "min-h-12 bg-ink px-6 py-3 text-on-ink hover:bg-ink-2",
+    "press min-h-12 bg-accent px-6 py-3 text-ink hover:bg-ink hover:text-on-ink",
+  ink: "press min-h-12 bg-ink px-6 py-3 text-on-ink hover:bg-ink-2",
   link: "min-h-11 underline decoration-1 underline-offset-[5px] hover:decoration-2",
   linkInverse:
     "min-h-11 text-on-ink underline decoration-1 underline-offset-[5px] hover:decoration-2",
@@ -34,7 +34,7 @@ export function ButtonLink({
   ariaLabel,
 }: ButtonLinkProps) {
   const classes = cn(
-    "inline-flex items-center justify-center gap-2 font-medium transition-[background-color,color,text-decoration-thickness,transform] duration-150 active:translate-y-px",
+    "inline-flex items-center justify-center gap-2 font-medium",
     variants[variant],
     className,
   );

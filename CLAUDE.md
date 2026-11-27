@@ -81,6 +81,7 @@ Blanco y negro, una sola familia, un acento naranja reservado para la acción pr
 
 - Firma: el nombre sube desde su línea base al cargar (`.mask-line`).
 - Entradas por scroll: `<InView>` pone `data-armed`/`data-inview`; los hijos con `.reveal` (y `--i` para el orden) o `.clip-reveal` (barra de proceso) animan en CSS. Sin JS o con `prefers-reduced-motion`, todo es visible.
+- Interacción (criterio de Emil Kowalski): todo lo que se pulsa lleva `.press` (se encoge a 0.97 en 160ms; `.press-wide` a 0.99). El menú móvil entra en 200ms con `@starting-style` y se cierra al instante; las respuestas del FAQ entran con un fundido; la vista previa de trabajo cruza imágenes con un desenfoque de 2px.
 - Lotties: se cargan al entrar en pantalla, se pausan fuera y con reduced-motion muestran el primer cuadro. Sus fondos fueron recoloreados a `tone` (#f1f1ef) para fundirse con el espacio de imagen.
 
 ---

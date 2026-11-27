@@ -23,7 +23,7 @@ export function ActionRow({
 }: ActionRowProps) {
   const external = /^https?:/.test(href);
   const classes = cn(
-    "group flex items-center justify-between gap-4 transition-colors duration-150",
+    "press press-wide group flex items-center justify-between gap-4",
     primary
       ? "bg-accent text-ink hover:bg-ink hover:text-on-ink p-5 md:p-7"
       : "bg-tone hover:bg-tone-2 px-5 py-4 md:px-7 md:py-6",
@@ -47,7 +47,7 @@ export function ActionRow({
       <span
         aria-hidden="true"
         className={cn(
-          "shrink-0 transition-transform duration-200 group-hover:translate-x-1",
+          "shrink-0 transition-transform duration-200 ease-[var(--ease-out)] group-hover:translate-x-1",
           primary ? "type-lead" : "type-title",
         )}
       >

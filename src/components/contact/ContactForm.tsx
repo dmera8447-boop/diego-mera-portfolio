@@ -143,7 +143,7 @@ export function ContactForm({ t }: { t: Dictionary["contact"]["form"] }) {
             <label
               key={k}
               className={cn(
-                "inline-flex min-h-11 cursor-pointer items-center px-4 font-medium transition-colors duration-150 has-[:focus-visible]:outline has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-offset-2",
+                "press inline-flex min-h-11 cursor-pointer items-center px-4 font-medium has-[:focus-visible]:outline has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-offset-2",
                 kind === k ? "bg-ink text-on-ink" : "bg-tone hover:bg-tone-2",
               )}
             >
@@ -187,7 +187,7 @@ export function ContactForm({ t }: { t: Dictionary["contact"]["form"] }) {
         <button
           type="submit"
           disabled={busy}
-          className="bg-accent text-ink hover:bg-ink hover:text-on-ink inline-flex min-h-12 w-full items-center justify-center px-6 py-3 font-medium transition-colors duration-150 active:translate-y-px disabled:cursor-not-allowed disabled:opacity-60 sm:w-auto"
+          className="bg-accent text-ink hover:bg-ink hover:text-on-ink press inline-flex min-h-12 w-full items-center justify-center px-6 py-3 font-medium disabled:cursor-not-allowed disabled:opacity-60 sm:w-auto"
         >
           {busy ? t.sending : t.submit}
         </button>

@@ -162,7 +162,7 @@ export default async function CaseStudyPage({ params }: { params: Params }) {
                   {next.shortTitle}{" "}
                   <span
                     aria-hidden="true"
-                    className="inline-block transition-transform duration-200 group-hover:translate-x-2"
+                    className="inline-block transition-transform duration-200 ease-[var(--ease-out)] group-hover:translate-x-2"
                   >
                     →
                   </span>

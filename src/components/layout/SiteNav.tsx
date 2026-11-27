@@ -96,7 +96,7 @@ export function SiteNav({ lang, t, common }: SiteNavProps) {
       <div
         id={panelId}
         hidden={!open}
-        className="bg-bg px-edge fixed inset-x-0 top-[var(--nav-h)] bottom-0 z-40 overflow-y-auto pt-6 pb-10 md:hidden"
+        className="menu-panel bg-bg px-edge fixed inset-x-0 top-[var(--nav-h)] bottom-0 z-40 overflow-y-auto pt-6 pb-10 md:hidden"
       >
         <nav aria-label="Principal">
           <ul className="flex flex-col gap-2">

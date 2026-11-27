@@ -190,7 +190,7 @@ Esquinas rectas en todo: botones, campos, chips, imágenes y bloques. No hay rad
 Directos y sólidos; el cambio de estado es un cambio de color completo, no un efecto.
 - **Shape:** rectos (0px), altura mínima de 48px y padding de 12px 24px, peso 500.
 - **Primary:** fondo naranja señal con texto en tinta. Solo para agendar.
-- **Hover / Focus:** el primario pasa a tinta con texto blanco; transición de 150ms. Al presionar baja 1px. El foco es un contorno de tinta de 2px con 3px de separación.
+- **Hover / Focus:** el primario pasa a tinta con texto blanco; transición de 160ms. Al presionar se encoge a 0.97 (clase `.press`; las filas anchas a 0.99). El foco es un contorno de tinta de 2px con 3px de separación.
 - **Ink:** fondo tinta y texto blanco; hover a tinta segunda. Acción secundaria (WhatsApp, email).
 - **Link:** texto subrayado (1px, separación 5px) que engrosa a 2px en hover; altura mínima de 44px. Hay una variante inversa sobre tinta.
 
